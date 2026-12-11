@@ -17,9 +17,6 @@
 [submodule "interpretR"]
 	path = interpretR
 	url = https://github.com/cran/interpretR
-[submodule "kernelFactory"]
-	path = kernelFactory
-	url = https://github.com/cran/kernelFactory
 [submodule "rotationForest"]
 	path = rotationForest
 	url = https://github.com/cran/rotationForest
